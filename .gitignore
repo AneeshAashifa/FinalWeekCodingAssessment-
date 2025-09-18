@@ -1,0 +1,11 @@
+# Ignore Visual Studio related files
+.vs/
+*.vsidx
+*.suo
+*.user
+*.cache
+*.db
+
+# Build outputs
+bin/
+obj/
